@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+#drum-machine {
+    max-width: 500px;
+    margin: 2rem auto;
+}
+
+.drum-pad.active {
+  background-color: #ff5722 !important;
+  box-shadow: 0 0 15px #ff5722;
+  transform: scale(1.1);
+  transition: all 0.1s ease;
+}
